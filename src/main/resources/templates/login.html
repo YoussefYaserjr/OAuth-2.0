@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - OAuth2 Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 400px;
+            margin: 100px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .login-container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 { color: #333; margin-bottom: 30px; }
+        .oauth-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            color: white;
+        }
+        .google { background: #4285f4; }
+        .github { background: #333; }
+        .oauth-btn:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+<div class="login-container">
+    <h1>🔐 Sign In</h1>
+    <p>Choose your authentication provider:</p>
+
+    <a href="/oauth2/authorization/google" class="oauth-btn google">
+        Continue with Google
+    </a>
+
+    <a href="/oauth2/authorization/github" class="oauth-btn github">
+        Continue with GitHub
+    </a>
+</div>
+</body>
+</html>
